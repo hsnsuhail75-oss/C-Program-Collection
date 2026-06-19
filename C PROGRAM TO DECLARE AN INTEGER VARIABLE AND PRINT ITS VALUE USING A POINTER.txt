@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main() 
+{
+    int num = 99;
+    int *ptr;
+    ptr = &num;
+    printf("The value of the integer variable is: %d\n", *ptr);
+    return 0;
+}
