@@ -1,0 +1,16 @@
+#include <stdio.h>
+struct Book 
+{
+    int id;
+    char title[100];
+    float price;
+};
+int main() 
+{
+    struct Book b;
+    printf("Enter ID, Title (no spaces), and Price: \n");
+    scanf("%d %s %f", &b.id, b.title, &b.price);
+    printf("\n--- Book Details ---\n");
+    printf("ID: %d\nTitle: %s\nPrice: $%.2f\n", b.id, b.title, b.price);
+    return 0;
+}
